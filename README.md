@@ -1,24 +1,13 @@
 <div align="center">
-  <!-- Animated Typing Header -->
   <img src="https://demolab.com" alt="Typing SVG" />
 </div>
 
 <p align="center">
-  <a href="https://netlify.app">
-    <img src="https://shields.io" />
-  </a>
-  <a href="https://vercel.app">
-    <img src="https://shields.io" />
-  </a>
-  <a href="https://codeforces.com">
-    <img src="https://shields.io" />
-  </a>
-  <a href="https://codechef.com">
-    <img src="https://shields.io" />
-  </a>
-  <a href="mailto:pankajad21@gmail.com">
-    <img src="https://shields.io" />
-  </a>
+  <a href="https://vercel.app"><img src="https://shields.io" /></a>
+  <a href="https://netlify.app"><img src="https://shields.io" /></a>
+  <a href="https://codeforces.com"><img src="https://shields.io" /></a>
+  <a href="https://codechef.com"><img src="https://shields.io" /></a>
+  <a href="mailto:pankajad21@gmail.com"><img src="https://shields.io" /></a>
 </p>
 
 ---
@@ -79,7 +68,7 @@
 
 | Project | Architecture, Stack & Engineering Impact | Links |
 | :--- | :--- | :--- |
-| **1. AI Invoice & Tax Reconciliation Agent** | 2-Way financial audit engine comparing Buyer POs vs Supplier Invoices (native PDF & Text) using Gemini AI extraction + 2-stage deterministic identity, quantity, pricing & GST validation. | [Code](https://github.com/helloa12433/AI-Invoice-Tax-Reconciliation-Engine) · [Live App](https://vercel.app) |
+| **1. AI Invoice & Tax Reconciliation Agent** | 2-Way financial audit engine comparing Buyer POs vs Supplier Invoices (native PDF & Text) using Gemini AI extraction + 2-stage deterministic identity, quantity, pricing & GST validation. | [Code](https://github.com) · [Live App](https://vercel.app) |
 | **2. RideSync — Distributed Carpooling Platform** | High-throughput microservices backend (`Node.js, TypeScript, Kafka, Redis GEOSEARCH, PostgreSQL, Docker`) cutting API latency by **83%**, preventing double-bookings via Redis locks, and enabling <5-min AutoShift rider rescue. | [Code](https://github.com) |
 | **3. AI Agent Workflow Builder** | Multi-tenant AI-powered workflow orchestration platform (`TypeScript`) enabling organizations to define, execute, and monitor multi-step agent pipelines with real-time feedback. | [Code](https://github.com) |
 | **4. The Lenny Growth Assistant (RAG)** | Full-stack local AI growth assistant powered by **RAG, local Ollama, PostgreSQL, React, and FastAPI** with containerized Docker deployment. | [Code](https://github.com) |
@@ -92,9 +81,5 @@
 
 <div align="center">
   <img height="165" src="https://vercel.app" />
-  <img height="165" src="https://vercel.app" />
-</div>
-
-<div align="center">
-  <img src="https://herokuapp.com" />
+  <img height="165" src="https://herokuapp.com" />
 </div>
