@@ -13,6 +13,8 @@
 <a href="mailto:pankajad21@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
+  <a href="https://codeforces.com"><img src="https://shields.io" /></a>
+  <a href="https://codechef.com"><img src="https://shields.io" /></a>
 
 </div>
 
