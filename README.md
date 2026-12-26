@@ -115,7 +115,7 @@ I enjoy building backend systems, distributed architectures, and practical AI-po
 | Project | Description | Tech Stack |
 |:---|:---|:---|
 | [AI Invoice & Tax Reconciliation Engine](https://github.com/helloa12433/AI-Invoice-Tax-Reconciliation-Engine) | 2-Way PO vs Invoice audit engine with Gemini AI and deterministic GST, quantity, and identity checks. [Live App](https://ai-invoice-tax-reconciliation-engin.vercel.app/) | Gemini AI, JavaScript, Node.js |
-| [RideSync — Distributed Scheduled Carpooling Platform](https://github.com/helloa12433/Distributed-Scheduled-Transparent-Carpooling-Platform-High-Throughput-and-Low-Latency-) | Distributed carpooling platform with high-throughput, low-latency architecture and 83% lower latency. | Node.js, TypeScript, Kafka, Redis GEOSEARCH, PostgreSQL, Docker |
+| [RideSync — Distributed Scheduled Carpooling Platform](https://github.com/helloa12433/Distributed-Scheduled-Transparent-Carpooling-Platform-High-Throughput-and-Low-Latency-) | Distributed carpooling platform with high-throughput, low-latency architecture and 83% lower latency. | Node.js, JavaScript, Kafka, Redis GEOSEARCH, PostgreSQL, Docker |
 | [AI Agent Workflow Builder](https://github.com/helloa12433/AI-agent-Workflow-Builder) | Multi-tenant AI workflow orchestration platform. | TypeScript |
 | [The Lenny Growth Assistant](https://github.com/helloa12433/The-Lenny-Growth-Assistant) | Full-stack local RAG assistant. | Ollama, PostgreSQL, React, FastAPI, Docker |
 | [Multi-Window Media Sequencer](https://github.com/helloa12433/Multi-Window-Media-Sequencer-with-Sync-Playback) | Synchronized playback engine across multiple windows. | React, Go, PostgreSQL |
