@@ -5,16 +5,20 @@
 <br/>
 
 <a href="https://ai-invoice-tax-reconciliation-engin.vercel.app/">
-<img src="https://img.shields.io/badge/Live_AI_App-Visit_Project-00C853?style=for-the-badge&logo=vercel&logoColor=white" alt="Live AI App"/>
+  <img src="https://img.shields.io/badge/Live_AI_App-Visit_Project-00C853?style=for-the-badge&logo=vercel&logoColor=white" alt="Live AI App"/>
 </a>
 <a href="https://portfoliopankajdistributedsystems.netlify.app/">
-<img src="https://img.shields.io/badge/Portfolio-Explore-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  <img src="https://img.shields.io/badge/Portfolio-Explore-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
 </a>
 <a href="mailto:pankajad21@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
-  <a href="https://codeforces.com"><img src="https://shields.io" /></a>
-  <a href="https://codechef.com"><img src="https://shields.io" /></a>
+<a href="https://codeforces.com/contests/with/helloa">
+  <img src="https://img.shields.io/badge/Codeforces-Master%20%7C%202113-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces Master 2113"/>
+</a>
+<a href="https://www.codechef.com/users/pankajad20">
+  <img src="https://img.shields.io/badge/CodeChef-5%20Star%20%7C%202035-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef 5 Star 2035"/>
+</a>
 
 </div>
 
