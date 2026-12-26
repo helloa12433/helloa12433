@@ -1,85 +1,168 @@
 <div align="center">
-  <img src="https://demolab.com" alt="Typing SVG" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=2500&pause=900&color=58A6FF&center=true&vCenter=true&width=850&height=55&lines=Hi%2C+I'm+Pankaj+Kumar;Systems+%26+AI+Agents+Engineer;Codeforces+Master+(2113)+%7C+CodeChef+5-Star+(2035);2%2C700%2B+Algorithmic+Problems+Solved" alt="Typing SVG" />
+
+<br/>
+
+<a href="https://ai-invoice-tax-reconciliation-engin.vercel.app/">
+  <img src="https://img.shields.io/badge/Live_AI_App-Visit_Project-00C853?style=for-the-badge&logo=vercel&logoColor=white" alt="Live AI App"/>
+</a>
+<a href="https://portfoliopankajdistributedsystems.netlify.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Explore-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+</a>
+<a href="https://codeforces.com/contests/with/helloa">
+  <img src="https://img.shields.io/badge/Codeforces-Master%202113-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/>
+</a>
+<a href="https://www.codechef.com/users/pankajad20">
+  <img src="https://img.shields.io/badge/CodeChef-5%20Star-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
+</a>
+<a href="mailto:pankajad21@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
 </div>
 
-<p align="center">
-  <a href="https://vercel.app"><img src="https://shields.io" /></a>
-  <a href="https://netlify.app"><img src="https://shields.io" /></a>
-  <a href="https://codeforces.com"><img src="https://shields.io" /></a>
-  <a href="https://codechef.com"><img src="https://shields.io" /></a>
-  <a href="mailto:pankajad21@gmail.com"><img src="https://shields.io" /></a>
+---
+
+## About Me
+
+I'm **Pankaj Kumar**, a Computer Science & Engineering student at **Chandigarh University**, currently in my **4th Year (7th Semester)**, graduating in **May 2027**.
+
+I enjoy building backend systems, distributed architectures, and practical AI-powered applications. My focus is on engineering reliable systems, solving complex algorithmic problems, and turning ideas into working software.
+
+- **Purple Business — Backend Developer Intern**
+  - Shipped live AI agents working with business owners, reducing manual tasks by 65%.
+  - Connected REST APIs to accounting systems, improving onboarding speed by 55%.
+  - Improved system uptime by 85%.
+
+- **Axionix Technologies — Backend Developer Intern**
+  - Built Node.js/TypeScript APIs synchronizing enterprise ERP and invoice data, improving fetch speed by 50%.
+  - Automated PostgreSQL validation, reducing errors by 95%.
+  - Integrated billing webhooks, reducing processing delays by 40%.
+
+- **Competitive Programming**
+  - Codeforces Master — 2113.
+  - CodeChef 5-Star — 2035.
+  - GeeksforGeeks 5-Star.
+  - CodeStudio Master.
+  - Rank 1 — IIT Bhilai.
+  - 2,700+ algorithmic problems solved.
+  - Problem Setter — Created 100+ problems at Chandigarh University.
+
+---
+
+## Tech Stack
+
+**Languages**
+
+<p>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+</p>
+
+**Backend & Distributed Systems**
+
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/>
+  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
+</p>
+
+**Databases**
+
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Apache_Cassandra-1287B1?style=for-the-badge&logo=apachecassandra&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+</p>
+
+**AI & AI Agents**
+
+<p>
+  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white"/>
+  <img src="https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge&logo=databricks&logoColor=white"/>
+</p>
+
+**Frontend**
+
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
+</p>
+
+**DevOps & Cloud**
+
+<p>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
 </p>
 
 ---
 
-### 🚀 About Me
+## Featured Projects
 
-- 🎓 **Education:** Currently a **4th-Year (7th Semester)** Computer Science & Engineering undergraduate at **Chandigarh University** (Graduating May 2027).
-- 🏗️ **Builder Mindset:** Passionate about architecting high-throughput, low-latency distributed backend systems, microservices, and zero-hallucination AI agents.
-- 💼 **Engineering Experience:**
-  - **Purple Business (Backend Developer Intern):** Shipped live AI agents directly with business owners (cutting manual tasks by **65%**), connected REST APIs to accounting systems (**55%** faster onboarding), and boosted system uptime by **85%**.
-  - **Axionix Technologies (Backend Developer Intern):** Built Node.js/TypeScript APIs syncing enterprise ERP & invoice data (**50%** faster fetch), automated PostgreSQL validation (**95%** fewer entry errors), and integrated billing webhooks (**40%** lower delays).
-- 🏆 **Competitive Programming (2,700+ Problems Solved):**
-  - **Codeforces Master** (Peak Rating: **2113**) · **CodeChef 5-Star** (Peak Rating: **2035**) · **GFG 5-Star** · **CodeStudio Master** · **Rank 1 at IIT Bhilai**
-  - Authored & tested **100+ algorithmic problems** as a Problem Setter at Chandigarh University.
+| Project | Description | Tech Stack |
+|:---|:---|:---|
+| [AI Invoice & Tax Reconciliation Engine](https://github.com/helloa12433/AI-Invoice-Tax-Reconciliation-Engine) | 2-Way PO vs Invoice audit engine with Gemini AI and deterministic GST, quantity, and identity checks. [Live App](https://ai-invoice-tax-reconciliation-engin.vercel.app/) | Gemini AI, JavaScript, Node.js |
+| [RideSync — Distributed Scheduled Carpooling Platform](https://github.com/helloa12433/Distributed-Scheduled-Transparent-Carpooling-Platform-High-Throughput-and-Low-Latency-) | Distributed carpooling platform with high-throughput, low-latency architecture and 83% lower latency. | Node.js, TypeScript, Kafka, Redis GEOSEARCH, PostgreSQL, Docker |
+| [AI Agent Workflow Builder](https://github.com/helloa12433/AI-agent-Workflow-Builder) | Multi-tenant AI workflow orchestration platform. | TypeScript |
+| [The Lenny Growth Assistant](https://github.com/helloa12433/The-Lenny-Growth-Assistant) | Full-stack local RAG assistant. | Ollama, PostgreSQL, React, FastAPI, Docker |
+| [Multi-Window Media Sequencer](https://github.com/helloa12433/Multi-Window-Media-Sequencer-with-Sync-Playback) | Synchronized playback engine across multiple windows. | React, Go, PostgreSQL |
+| [EVE Diagnostic Booking API](https://github.com/helloa12433/EVE-Diagnostic-Booking-API) | Backend booking API with JWT authentication and idempotent payments. | Node.js, Express, PostgreSQL |
 
 ---
 
-### 🛠️ Tech Stack & Infrastructure
+## Competitive Programming
 
 <div align="center">
 
-  **Languages**  
-  ![C++](https://shields.io)
-  ![Java](https://shields.io)
-  ![Python](https://shields.io)
-  ![Go](https://shields.io)
-  ![TypeScript](https://shields.io)
-  ![JavaScript](https://shields.io)
-  ![SQL](https://shields.io)
+<a href="https://codeforces.com/contests/with/helloa">
+  <img src="https://img.shields.io/badge/Codeforces-Master%20%7C%202113-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/>
+</a>
+<a href="https://www.codechef.com/users/pankajad20">
+  <img src="https://img.shields.io/badge/CodeChef-5%20Star%20%7C%202035-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
+</a>
 
-  **Backend, Databases & Message Queues**  
-  ![Node.js](https://shields.io)
-  ![Express.js](https://shields.io)
-  ![FastAPI](https://shields.io)
-  ![Apache Kafka](https://shields.io)
-  ![RabbitMQ](https://shields.io)
-  ![Redis](https://shields.io)
-  ![PostgreSQL](https://shields.io)
-  ![Apache Cassandra](https://shields.io)
-  ![MongoDB](https://shields.io)
+<br/><br/>
 
-  **AI Agents, Frontend & Cloud / DevOps**  
-  ![Google Gemini](https://shields.io)
-  ![Ollama](https://shields.io)
-  ![RAG](https://shields.io)
-  ![React](https://shields.io)
-  ![Vite](https://shields.io)
-  ![Docker](https://shields.io)
-  ![Kubernetes](https://shields.io)
-  ![AWS](https://shields.io)
-  ![Google Cloud](https://shields.io)
+<img src="https://img.shields.io/badge/GeeksforGeeks-5%20Star-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white"/>
+<img src="https://img.shields.io/badge/CodeStudio-Master-6C63FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Problems%20Solved-2700%2B-FF9800?style=flat-square"/>
+<img src="https://img.shields.io/badge/Problem%20Setter-100%2B-009688?style=flat-square"/>
 
 </div>
 
 ---
 
-### 📌 Featured Engineering Projects (All 6 Systems)
+## GitHub Analytics
 
-| Project | Architecture, Stack & Engineering Impact | Links |
-| :--- | :--- | :--- |
-| **1. AI Invoice & Tax Reconciliation Agent** | 2-Way financial audit engine comparing Buyer POs vs Supplier Invoices (native PDF & Text) using Gemini AI extraction + 2-stage deterministic identity, quantity, pricing & GST validation. | [Code](https://github.com) · [Live App](https://vercel.app) |
-| **2. RideSync — Distributed Carpooling Platform** | High-throughput microservices backend (`Node.js, TypeScript, Kafka, Redis GEOSEARCH, PostgreSQL, Docker`) cutting API latency by **83%**, preventing double-bookings via Redis locks, and enabling <5-min AutoShift rider rescue. | [Code](https://github.com) |
-| **3. AI Agent Workflow Builder** | Multi-tenant AI-powered workflow orchestration platform (`TypeScript`) enabling organizations to define, execute, and monitor multi-step agent pipelines with real-time feedback. | [Code](https://github.com) |
-| **4. The Lenny Growth Assistant (RAG)** | Full-stack local AI growth assistant powered by **RAG, local Ollama, PostgreSQL, React, and FastAPI** with containerized Docker deployment. | [Code](https://github.com) |
-| **5. Multi-Window Media Sequencer** | Synchronized multi-window playback engine across independent playlists with a deterministic 5-hour cycle built using **React, Go, and PostgreSQL**. | [Code](https://github.com) |
-| **6. EVE Diagnostic Booking API** | Production-grade backend API (`Node.js, Express, PostgreSQL`) featuring JWT authentication, centre & test management, booking flows, simulated payments, and idempotent operations. | [Code](https://github.com) |
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=helloa12433&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Pankaj's GitHub Stats"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=helloa12433&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=helloa12433&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats"/>
+
+</div>
 
 ---
 
-### 📊 Live GitHub Analytics
-
 <div align="center">
-  <img height="165" src="https://vercel.app" />
-  <img height="165" src="https://herokuapp.com" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&height=35&lines=Building+systems.+Solving+problems.;Engineering+reliable+software%2C+one+commit+at+a+time." alt="Footer Typing Animation"/>
+
 </div>
