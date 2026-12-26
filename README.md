@@ -130,7 +130,7 @@ Currently looking for internship opportunities in:
 | [RideSync – Distributed Carpooling Platform](https://github.com/helloa12433/Distributed-Scheduled-Transparent-Carpooling-Platform-High-Throughput-and-Low-Latency-) | Scheduled carpooling platform built around distributed microservices, real-time coordination and high-throughput processing. Achieved 83% lower latency. | Node.js, JavaScript, Kafka, Redis GEOSEARCH, PostgreSQL, Docker |
 | [AI Agent Workflow Builder](https://github.com/helloa12433/AI-agent-Workflow-Builder) | Multi-tenant AI workflow orchestration platform. [Live Application](https://ai-agent-workflow-builder-a9ot.vercel.app/) | TypeScript |
 | [The Lenny Growth Assistant](https://github.com/helloa12433/The-Lenny-Growth-Assistant) | Full-stack local RAG assistant with locally running AI models. [Live Working Project Video](https://youtu.be/jjMiBdyibs0?si=IVSef8db0Mr24qZr) | Ollama, PostgreSQL, React, FastAPI, Docker |
-| [Multi-Window Media Sequencer](https://github.com/helloa12433/Multi-Window-Media-Sequencer-with-Sync-Playback) | Synchronized playback engine across multiple windows | [Live Application](https://multi-window-media-sequencer-with-s.vercel.app/) | Synchronized playback engine across multiple browser windows. | React, Go, PostgreSQL |
+| [Multi-Window Media Sequencer](https://github.com/helloa12433/Multi-Window-Media-Sequencer-with-Sync-Playback) | Synchronized playback engine across multiple windows. [Live Application](https://multi-window-media-sequencer-with-s.vercel.app/) | React, Go, PostgreSQL|
 | [EVE Diagnostic Booking API](https://github.com/helloa12433/EVE-Diagnostic-Booking-API) | Backend booking API with JWT authentication and idempotent payment handling. | Node.js, Express, PostgreSQL |
 
 ---
