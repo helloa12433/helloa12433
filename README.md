@@ -5,7 +5,15 @@
 <br/>
 
 <a href="https://ai-invoice-tax-reconciliation-engin.vercel.app/">
-  <img src="https://img.shields.io/badge/Live_AI_App-Visit_Project-00C853?style=for-the-badge&logo=vercel&logoColor=white" alt="Live AI App"/>
+  <img src="https://img.shields.io/badge/1_AI_Invoice_%26_Tax_Reconciliation_Agent-Live_App-00C853?style=for-the-badge&logo=vercel&logoColor=white" alt="AI Invoice & Tax Reconciliation Agent"/>
+</a>
+
+<a href="https://multi-window-media-sequencer-with-s.vercel.app/">
+  <img src="https://img.shields.io/badge/2_Multi--Window_Media_Sequencer_with_Sync_Playback-Live_Demo-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white" alt="Multi-Window Media Sequencer with Sync Playback"/>
+</a>
+
+<a href="https://youtu.be/jjMiBdyibs0?si=IVSef8db0Mr24qZr">
+  <img src="https://img.shields.io/badge/3_The_Lenny_Growth_Assistant-Watch_Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="The Lenny Growth Assistant"/>
 </a>
 <a href="https://portfoliopankajdistributedsystems.netlify.app/">
   <img src="https://img.shields.io/badge/Portfolio-Explore-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
